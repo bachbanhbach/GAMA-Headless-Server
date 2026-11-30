@@ -1,3 +1,18 @@
 .project
-includes/output/*
 .settings/
+includes/output/*
+src/includes/output/*
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# GAMA Headless runtime caches, workspaces, and raw bulk CSV dumps
+experiments/results/**/_work*/
+experiments/results/**/_gama_conf/
+experiments/results/**/_gama_ws/
+experiments/results/**/gama_out/
+experiments/results/**/gama_headless_out/
+experiments/results/**/csv/
