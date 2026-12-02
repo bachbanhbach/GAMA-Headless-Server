@@ -1,0 +1,21 @@
+{
+  "exp": "EXP03",
+  "reps": 30,
+  "scales": [
+    10,
+    25
+  ],
+  "step_min": 60,
+  "scenarios": [
+    "EXP03_N10_P1_DirectOnly",
+    "EXP03_N10_P2_Direct_Wall",
+    "EXP03_N10_P3_Direct_Human",
+    "EXP03_N10_P4_Direct_Wall_Human",
+    "EXP03_N10_P5_Full_4Pathways",
+    "EXP03_N25_P1_DirectOnly",
+    "EXP03_N25_P2_Direct_Wall",
+    "EXP03_N25_P3_Direct_Human",
+    "EXP03_N25_P4_Direct_Wall_Human",
+    "EXP03_N25_P5_Full_4Pathways"
+  ]
+}

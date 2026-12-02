@@ -1,0 +1,16 @@
+{
+  "exp": "EXP02",
+  "reps": 30,
+  "step_min": 60,
+  "scenarios": [
+    "EXP02_B1_NoHuman",
+    "EXP02_M1_Serpentine_c00",
+    "EXP02_M2_Random_c00",
+    "EXP02_M3_BioOrdered_c00",
+    "EXP02_M4_Zoned2F_c00",
+    "EXP02_M5_Serp_c25",
+    "EXP02_M6_Serp_c50",
+    "EXP02_M7_Serp_c75",
+    "EXP02_M8_Serp_c95"
+  ]
+}

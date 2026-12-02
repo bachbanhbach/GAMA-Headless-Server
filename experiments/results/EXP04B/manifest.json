@@ -1,0 +1,22 @@
+{
+  "exp": "EXP04B",
+  "reps": 30,
+  "step_min": 60,
+  "scenarios": [
+    "EXP04B_Ref_P20_F2_V2_D6_N20",
+    "EXP04B_Density_10pigs",
+    "EXP04B_Density_30pigs",
+    "EXP04B_Freq_1visit",
+    "EXP04B_Freq_3visits",
+    "EXP04B_Dur_2min",
+    "EXP04B_Dur_15min",
+    "EXP04B_Serp_1F",
+    "EXP04B_Serp_4F",
+    "EXP04B_Zoned_1F",
+    "EXP04B_Zoned_2F",
+    "EXP04B_Zoned_4F",
+    "EXP04B_Scale_10pens",
+    "EXP04B_Scale_25pens",
+    "EXP04B_Scale_40pens"
+  ]
+}

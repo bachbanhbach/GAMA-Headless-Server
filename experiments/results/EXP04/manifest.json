@@ -1,0 +1,19 @@
+{
+  "exp": "EXP04",
+  "k_samples": 100,
+  "reps_per_sample": 3,
+  "step_min": 60,
+  "params": [
+    "beta_within",
+    "beta_between",
+    "mean_latent_days",
+    "mean_infectious_days",
+    "case_fatality_rate",
+    "p_pickup",
+    "p_drop",
+    "fomite_decay_per_visit",
+    "visits_per_day",
+    "biosecurity_compliance",
+    "env_decay_rate"
+  ]
+}

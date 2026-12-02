@@ -1,0 +1,51 @@
+{
+  "exp": "EXP05",
+  "reps": 30,
+  "robust_k": 40,
+  "step_min": 60,
+  "strategies": [
+    {
+      "name": "EXP05_B2_Uncontrolled",
+      "cost": 0.0
+    },
+    {
+      "name": "EXP05_I1_MoveRestrict",
+      "cost": 1.0
+    },
+    {
+      "name": "EXP05_I2_PenZoning2F",
+      "cost": 2.0
+    },
+    {
+      "name": "EXP05_I3_Dedicated5F",
+      "cost": 4.0
+    },
+    {
+      "name": "EXP05_I4_Disinf_c85",
+      "cost": 2.5
+    },
+    {
+      "name": "EXP05_I5_Iso_Mortality",
+      "cost": 2.0
+    },
+    {
+      "name": "EXP05_I6_Iso_PLF_DFI",
+      "cost": 3.0
+    },
+    {
+      "name": "EXP05_I7_Comb_Standard",
+      "cost": 5.5
+    },
+    {
+      "name": "EXP05_I8_Comb_SmartPLF",
+      "cost": 6.5
+    }
+  ],
+  "robustness_strategies": [
+    "EXP05_B2_Uncontrolled",
+    "EXP05_I2_PenZoning2F",
+    "EXP05_I4_Disinf_c85",
+    "EXP05_I7_Comb_Standard",
+    "EXP05_I8_Comb_SmartPLF"
+  ]
+}
